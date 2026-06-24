@@ -1,0 +1,35 @@
+{
+  "executedAt": "2026-06-24T03:20:30.940Z",
+  "commands": [
+    {
+      "command": "pnpm fixtures:validate",
+      "status": "passed",
+      "result": "11 required fixtures present; canonical scenario validates with 3 routes."
+    },
+    {
+      "command": "pnpm format:check",
+      "status": "passed",
+      "result": "All matched files use Prettier style."
+    },
+    {
+      "command": "pnpm lint",
+      "status": "passed",
+      "result": "ESLint completed with zero warnings/errors."
+    },
+    {
+      "command": "pnpm typecheck",
+      "status": "passed",
+      "result": "TypeScript completed with no errors."
+    },
+    {
+      "command": "pnpm test",
+      "status": "passed",
+      "result": "9 files, 19 tests passed."
+    },
+    {
+      "command": "pnpm test:e2e",
+      "status": "passed",
+      "result": "4 Playwright tests passed across desktop and mobile projects."
+    }
+  ]
+}

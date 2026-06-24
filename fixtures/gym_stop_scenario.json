@@ -1,0 +1,7 @@
+{
+  "fixture": "gym_stop_scenario",
+  "source": "Synthetic Demo",
+  "enabledStopIds": ["gym"],
+  "dwellMinutes": 90,
+  "showerBufferMinutes": 15
+}

@@ -1,0 +1,7 @@
+{
+  "fixture": "toll_discrepancy",
+  "source": "Synthetic Demo",
+  "road": "CityLink",
+  "providerEstimateAud": 10.1,
+  "officialScheduleAud": 8.2
+}

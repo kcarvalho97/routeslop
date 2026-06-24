@@ -1,0 +1,6 @@
+{
+  "executedAt": "2026-06-24T03:21:00.000Z",
+  "command": "docker --version",
+  "status": "unavailable",
+  "result": "Docker CLI is not installed in this environment. Dockerfile and docker-compose.yml were created but local Docker build/run could not be executed."
+}

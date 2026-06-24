@@ -1,0 +1,6 @@
+{
+  "fixture": "stale_cache",
+  "source": "Synthetic Demo",
+  "cacheAgeSeconds": 86400,
+  "label": "Stale Cache"
+}

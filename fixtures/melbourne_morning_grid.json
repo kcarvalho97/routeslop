@@ -1,0 +1,369 @@
+{
+  "id": "melbourne-morning-grid",
+  "name": "Wheelers Hill to Tullamarine morning comparison",
+  "origin": {
+    "id": "home",
+    "displayName": "Home",
+    "formattedAddress": "43 Brandon Park Drive, Wheelers Hill VIC 3150",
+    "coordinate": { "latitude": -37.9042, "longitude": 145.1667 },
+    "sourceProvider": "Synthetic Demo",
+    "provenance": {
+      "label": "Synthetic Demo",
+      "provider": "Application fixture",
+      "sourceType": "Application-owned synthetic fixture",
+      "fetchedAt": "2026-06-24T00:00:00+10:00",
+      "effectiveAt": "2026-06-24T07:00:00+10:00",
+      "confidence": 0.82,
+      "sourceId": "fixture-location-home"
+    },
+    "saved": true
+  },
+  "destination": {
+    "id": "work",
+    "displayName": "Work",
+    "formattedAddress": "1 Caterpillar Drive, Tullamarine VIC 3043",
+    "coordinate": { "latitude": -37.6894, "longitude": 144.8731 },
+    "sourceProvider": "Synthetic Demo",
+    "provenance": {
+      "label": "Synthetic Demo",
+      "provider": "Application fixture",
+      "sourceType": "Application-owned synthetic fixture",
+      "fetchedAt": "2026-06-24T00:00:00+10:00",
+      "effectiveAt": "2026-06-24T07:00:00+10:00",
+      "confidence": 0.82,
+      "sourceId": "fixture-location-work"
+    },
+    "saved": true
+  },
+  "stops": [
+    {
+      "id": "gym",
+      "location": {
+        "id": "gym-location",
+        "displayName": "Hi Life Fitness",
+        "formattedAddress": "18/217 Mickleham Road, Westmeadows VIC 3049",
+        "coordinate": { "latitude": -37.6771, "longitude": 144.8896 },
+        "sourceProvider": "Synthetic Demo",
+        "provenance": {
+          "label": "Synthetic Demo",
+          "provider": "Application fixture",
+          "sourceType": "Application-owned synthetic fixture",
+          "fetchedAt": "2026-06-24T00:00:00+10:00",
+          "effectiveAt": "2026-06-24T07:00:00+10:00",
+          "confidence": 0.82,
+          "sourceId": "fixture-location-gym"
+        },
+        "saved": true
+      },
+      "sequence": 1,
+      "mandatory": false,
+      "stopover": true,
+      "dwellMinutes": 90,
+      "arrivalBufferMinutes": 5,
+      "departureBufferMinutes": 15,
+      "openingHoursNote": "Demo mode does not verify opening hours.",
+      "enabled": false
+    }
+  ],
+  "schedule": {
+    "timezone": "Australia/Melbourne",
+    "workStart": "08:00",
+    "workFinish": "16:00",
+    "workdays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    "arrivalBufferMinutes": 10,
+    "mode": "arrive-by",
+    "sweepIntervalMinutes": 10,
+    "sweepWindowMinutes": 120
+  },
+  "vehicle": {
+    "vehicleClass": "passenger car",
+    "fuelType": "ULP91",
+    "litresPer100Km": 6.4,
+    "fuelPricePerLitre": 1.95,
+    "currency": "AUD",
+    "parkingCost": 0,
+    "hourlyValueOfTime": 35,
+    "annualWorkingWeeks": 46,
+    "annualWorkingDays": 230
+  },
+  "weights": {
+    "time": 35,
+    "toll": 20,
+    "fuel": 10,
+    "distance": 10,
+    "incident": 10,
+    "reliability": 10,
+    "complexity": 5
+  },
+  "providerDisagreement": {
+    "etaVarianceMinutes": 8,
+    "distanceVarianceKm": 1.9,
+    "severity": "moderate",
+    "explanation": "Synthetic validator source is 8 minutes slower on the CityLink-oriented candidate."
+  },
+  "routes": [
+    {
+      "id": "citylink-fastest",
+      "provider": "Synthetic Demo",
+      "providerRouteId": "demo-citylink-fastest",
+      "summary": "Monash, CityLink and Tullamarine Freeway",
+      "reason": "CityLink-oriented provider alternative",
+      "geometry": [
+        { "latitude": -37.9042, "longitude": 145.1667 },
+        { "latitude": -37.892, "longitude": 145.115 },
+        { "latitude": -37.861, "longitude": 145.06 },
+        { "latitude": -37.827, "longitude": 145.015 },
+        { "latitude": -37.812, "longitude": 144.97 },
+        { "latitude": -37.792, "longitude": 144.94 },
+        { "latitude": -37.735, "longitude": 144.91 },
+        { "latitude": -37.6894, "longitude": 144.8731 }
+      ],
+      "displayPolicy": {
+        "renderer": "demo-maplibre-osm",
+        "geometryMayBeCached": true,
+        "geometryMayBeExported": true,
+        "attribution": "Synthetic demo route geometry; map base attribution required.",
+        "mayCombineWithOtherProviderTraffic": true
+      },
+      "distanceKm": 44.8,
+      "freeFlowMinutes": 38,
+      "trafficAdjustedMinutes": 54,
+      "trafficDelayMinutes": 16,
+      "departureTime": "2026-06-24T06:55:00+10:00",
+      "arrivalTime": "2026-06-24T07:49:00+10:00",
+      "legs": [],
+      "trafficSegments": [],
+      "tolls": [
+        {
+          "road": "CityLink",
+          "operator": "Transurban",
+          "section": "Bolte Bridge / Tullamarine corridor synthetic section",
+          "direction": "northbound",
+          "providerEstimateAud": 8.2,
+          "officialScheduleAud": 8.2,
+          "effectiveDate": "2026-04-01",
+          "vehicleClass": "passenger car",
+          "passAssumption": "Melbourne account/pass assumption",
+          "dayType": "weekday",
+          "capApplied": false,
+          "totalAud": 8.2,
+          "confidence": 0.72,
+          "status": "confirmed",
+          "provenance": {
+            "label": "Synthetic Demo",
+            "provider": "Application fixture",
+            "sourceType": "Application-owned synthetic toll example",
+            "fetchedAt": "2026-06-24T00:00:00+10:00",
+            "effectiveAt": "2026-06-24T07:00:00+10:00",
+            "confidence": 0.72,
+            "sourceId": "demo-toll-citylink"
+          }
+        }
+      ],
+      "incidents": ["Synthetic heavy traffic near Bolte Bridge"],
+      "manoeuvres": [
+        {
+          "stepNumber": 1,
+          "instruction": "Join Monash Freeway westbound",
+          "road": "Monash Freeway",
+          "distanceKm": 16.4,
+          "durationMinutes": 19,
+          "trafficNote": "Moderate"
+        },
+        {
+          "stepNumber": 2,
+          "instruction": "Continue via CityLink",
+          "road": "CityLink",
+          "distanceKm": 12.6,
+          "durationMinutes": 18,
+          "trafficNote": "Heavy near bridge"
+        },
+        {
+          "stepNumber": 3,
+          "instruction": "Exit toward Tullamarine",
+          "road": "Tullamarine Freeway",
+          "distanceKm": 15.8,
+          "durationMinutes": 17
+        }
+      ],
+      "labels": ["Fastest", "Tolled", "Predictive demo"],
+      "confidence": 0.78,
+      "freshness": "Synthetic morning fixture",
+      "provenance": {
+        "label": "Synthetic Demo",
+        "provider": "Application fixture",
+        "sourceType": "Application-owned synthetic route",
+        "fetchedAt": "2026-06-24T00:00:00+10:00",
+        "effectiveAt": "2026-06-24T07:00:00+10:00",
+        "confidence": 0.82,
+        "sourceId": "demo-route-citylink"
+      },
+      "geometryFingerprint": "pending"
+    },
+    {
+      "id": "m80-partial-toll",
+      "provider": "Synthetic Demo",
+      "providerRouteId": "demo-m80-partial",
+      "summary": "EastLink, M80 and airport approach",
+      "reason": "Partial toll and orbital corridor",
+      "geometry": [
+        { "latitude": -37.9042, "longitude": 145.1667 },
+        { "latitude": -37.86, "longitude": 145.2 },
+        { "latitude": -37.78, "longitude": 145.13 },
+        { "latitude": -37.72, "longitude": 145.04 },
+        { "latitude": -37.7, "longitude": 144.95 },
+        { "latitude": -37.6894, "longitude": 144.8731 }
+      ],
+      "displayPolicy": {
+        "renderer": "demo-maplibre-osm",
+        "geometryMayBeCached": true,
+        "geometryMayBeExported": true,
+        "attribution": "Synthetic demo route geometry; map base attribution required.",
+        "mayCombineWithOtherProviderTraffic": true
+      },
+      "distanceKm": 51.2,
+      "freeFlowMinutes": 45,
+      "trafficAdjustedMinutes": 62,
+      "trafficDelayMinutes": 17,
+      "departureTime": "2026-06-24T06:47:00+10:00",
+      "arrivalTime": "2026-06-24T07:49:00+10:00",
+      "legs": [],
+      "trafficSegments": [],
+      "tolls": [
+        {
+          "road": "EastLink",
+          "operator": "ConnectEast",
+          "section": "Ringwood to Monash synthetic section",
+          "direction": "northbound",
+          "providerEstimateAud": 5.9,
+          "officialScheduleAud": 5.9,
+          "effectiveDate": "2025-07-01",
+          "vehicleClass": "passenger car",
+          "passAssumption": "Melbourne account/pass assumption",
+          "dayType": "weekday",
+          "capApplied": false,
+          "totalAud": 5.9,
+          "confidence": 0.68,
+          "status": "confirmed",
+          "provenance": {
+            "label": "Synthetic Demo",
+            "provider": "Application fixture",
+            "sourceType": "Application-owned synthetic toll example",
+            "fetchedAt": "2026-06-24T00:00:00+10:00",
+            "effectiveAt": "2026-06-24T07:00:00+10:00",
+            "confidence": 0.68,
+            "sourceId": "demo-toll-eastlink"
+          }
+        }
+      ],
+      "incidents": [],
+      "manoeuvres": [
+        {
+          "stepNumber": 1,
+          "instruction": "Head toward EastLink",
+          "road": "EastLink",
+          "distanceKm": 19.5,
+          "durationMinutes": 22
+        },
+        {
+          "stepNumber": 2,
+          "instruction": "Use M80 orbital",
+          "road": "M80 Ring Road",
+          "distanceKm": 25.2,
+          "durationMinutes": 31,
+          "trafficNote": "Moderate"
+        },
+        {
+          "stepNumber": 3,
+          "instruction": "Approach Tullamarine",
+          "road": "Airport Drive",
+          "distanceKm": 6.5,
+          "durationMinutes": 9
+        }
+      ],
+      "labels": ["Partial toll", "Orbital", "Lower incident risk"],
+      "confidence": 0.74,
+      "freshness": "Synthetic morning fixture",
+      "provenance": {
+        "label": "Synthetic Demo",
+        "provider": "Application fixture",
+        "sourceType": "Application-owned synthetic route",
+        "fetchedAt": "2026-06-24T00:00:00+10:00",
+        "effectiveAt": "2026-06-24T07:00:00+10:00",
+        "confidence": 0.82,
+        "sourceId": "demo-route-m80"
+      },
+      "geometryFingerprint": "pending"
+    },
+    {
+      "id": "arterial-zero-toll",
+      "provider": "Synthetic Demo",
+      "providerRouteId": "demo-zero-toll",
+      "summary": "Springvale Road, Bell Street and airport arterials",
+      "reason": "Zero toll candidate",
+      "geometry": [
+        { "latitude": -37.9042, "longitude": 145.1667 },
+        { "latitude": -37.86, "longitude": 145.16 },
+        { "latitude": -37.82, "longitude": 145.08 },
+        { "latitude": -37.77, "longitude": 145.02 },
+        { "latitude": -37.72, "longitude": 144.94 },
+        { "latitude": -37.6894, "longitude": 144.8731 }
+      ],
+      "displayPolicy": {
+        "renderer": "demo-maplibre-osm",
+        "geometryMayBeCached": true,
+        "geometryMayBeExported": true,
+        "attribution": "Synthetic demo route geometry; map base attribution required.",
+        "mayCombineWithOtherProviderTraffic": true
+      },
+      "distanceKm": 47.6,
+      "freeFlowMinutes": 55,
+      "trafficAdjustedMinutes": 78,
+      "trafficDelayMinutes": 23,
+      "departureTime": "2026-06-24T06:31:00+10:00",
+      "arrivalTime": "2026-06-24T07:49:00+10:00",
+      "legs": [],
+      "trafficSegments": [],
+      "tolls": [],
+      "incidents": ["Synthetic roadworks near Bell Street"],
+      "manoeuvres": [
+        {
+          "stepNumber": 1,
+          "instruction": "Use Springvale Road northbound",
+          "road": "Springvale Road",
+          "distanceKm": 15.1,
+          "durationMinutes": 25,
+          "trafficNote": "Heavy signals"
+        },
+        {
+          "stepNumber": 2,
+          "instruction": "Continue via Bell Street",
+          "road": "Bell Street",
+          "distanceKm": 20.4,
+          "durationMinutes": 36,
+          "trafficNote": "Roadworks"
+        },
+        {
+          "stepNumber": 3,
+          "instruction": "Use airport arterials",
+          "road": "Mickleham Road",
+          "distanceKm": 12.1,
+          "durationMinutes": 17
+        }
+      ],
+      "labels": ["Zero Toll", "Lower cash cost", "Higher delay"],
+      "confidence": 0.66,
+      "freshness": "Synthetic morning fixture",
+      "provenance": {
+        "label": "Synthetic Demo",
+        "provider": "Application fixture",
+        "sourceType": "Application-owned synthetic route",
+        "fetchedAt": "2026-06-24T00:00:00+10:00",
+        "effectiveAt": "2026-06-24T07:00:00+10:00",
+        "confidence": 0.82,
+        "sourceId": "demo-route-zero-toll"
+      },
+      "geometryFingerprint": "pending"
+    }
+  ]
+}

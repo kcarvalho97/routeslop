@@ -1,0 +1,15 @@
+{
+  "command": "pnpm validate:env",
+  "executedAt": "2026-06-24T03:14:32.049Z",
+  "status": "passed",
+  "result": {
+    "APP_MODE": "demo",
+    "GOOGLE_MAPS_SERVER_KEY": false,
+    "NEXT_PUBLIC_GOOGLE_MAPS_BROWSER_KEY": false,
+    "TOMTOM_API_KEY": false,
+    "VICTORIA_OPEN_DATA_API_KEY": false,
+    "RATE_LIMIT_PER_MINUTE": 30,
+    "LOG_LEVEL": "info"
+  },
+  "notes": "Values are booleans or non-secret config only."
+}

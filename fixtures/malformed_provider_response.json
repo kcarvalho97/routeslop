@@ -1,0 +1,5 @@
+{
+  "fixture": "malformed_provider_response",
+  "source": "Synthetic Demo",
+  "payload": { "routes": "not-an-array" }
+}

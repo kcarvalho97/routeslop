@@ -1,0 +1,6 @@
+{
+  "fixture": "provider_failure",
+  "source": "Synthetic Demo",
+  "errorClass": "provider_unavailable",
+  "status": 503
+}

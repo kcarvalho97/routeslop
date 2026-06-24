@@ -1,0 +1,11 @@
+{
+  "command": "pnpm test:live",
+  "executedAt": "2026-06-24T03:20:30.940Z",
+  "status": "unavailable",
+  "reason": "No live provider credentials configured. Demo and fixture tests were used instead.",
+  "providers": {
+    "googleConfigured": false,
+    "tomtomConfigured": false
+  },
+  "tested": []
+}

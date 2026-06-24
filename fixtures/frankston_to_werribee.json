@@ -1,0 +1,8 @@
+{
+  "fixture": "frankston_to_werribee",
+  "source": "Synthetic Demo",
+  "origin": "Frankston VIC",
+  "destination": "Werribee VIC",
+  "distanceKm": 82.4,
+  "trafficAdjustedMinutes": 96
+}

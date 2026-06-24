@@ -1,0 +1,128 @@
+- .env.example
+- .github/
+  - workflows/
+    - ci.yml
+    - release.yml
+- .gitignore
+- .node-version
+- .nvmrc
+- AGENTS.md
+- CHANGELOG.md
+- CONTRIBUTING.md
+- Dockerfile
+- LICENSE
+- PLANS.md
+- PROGRESS.md
+- README.md
+- SECURITY.md
+- coverage/
+  - coverage-summary.json
+- docker-compose.yml
+- docs/
+  - 00_WORKSPACE_ASSESSMENT.md
+  - 01_API_RESEARCH_MATRIX.md
+  - 02_DATA_PROVENANCE.md
+  - 03_TOLL_MODEL.md
+  - 04_TEST_STRATEGY.md
+  - 05_HOSTING_ANALYSIS.md
+  - 06_LIMITATIONS.md
+  - 07_REQUIREMENTS_TRACEABILITY.md
+  - 08_VERIFICATION_EVIDENCE.md
+  - adr/
+    - 001-stack-selection.md
+    - 002-map-provider.md
+    - 003-routing-provider-strategy.md
+    - 004-cache-strategy.md
+    - 005-toll-model.md
+  - screenshots/
+    - desktop-default.png
+    - desktop-route-comparison.png
+    - diagnostics.png
+    - gym-before-work.png
+    - mobile-default.png
+- eslint.config.mjs
+- fixtures/
+  - README.md
+  - dst_transition.json
+  - frankston_to_werribee.json
+  - gym_stop_scenario.json
+  - malformed_provider_response.json
+  - melbourne_morning_grid.json
+  - no_route.json
+  - no_toll_scenario.json
+  - provider_failure.json
+  - quota_exceeded.json
+  - stale_cache.json
+  - toll_discrepancy.json
+- next-env.d.ts
+- next.config.mjs
+- package.json
+- playwright.config.ts
+- pnpm-lock.yaml
+- pnpm-workspace.yaml
+- prettier.config.mjs
+- public/
+- scripts/
+  - capture_screenshots.ts
+  - create_release.ts
+  - run_live_smoke_tests.ts
+  - validate_env.ts
+  - verify_fixtures.ts
+- src/
+  - app/
+    - api/
+    - globals.css
+    - layout.tsx
+    - page.tsx
+    - test-bench/
+  - cache/
+    - cacheKey.ts
+  - components/
+    - CommuteApp.tsx
+  - config/
+    - env.ts
+  - diagnostics/
+  - domain/
+    - defaultScenario.ts
+    - types.ts
+  - exports/
+    - exporters.ts
+  - optimisation/
+    - costs.ts
+    - scoring.ts
+  - provenance/
+    - provenance.ts
+  - providers/
+    - demoProvider.ts
+    - errors.ts
+    - googleProvider.ts
+    - index.ts
+    - providerTypes.ts
+    - tomtomProvider.ts
+  - routing/
+    - arriveBy.ts
+    - geometry.ts
+  - tolls/
+    - tollEngine.ts
+- test-results/
+  - .last-run.json
+- tests/
+  - contract/
+    - providers.test.ts
+  - e2e/
+    - demo.spec.ts
+  - integration/
+    - scenario.test.ts
+  - live/
+  - unit/
+    - arriveBy.test.ts
+    - cacheKey.test.ts
+    - costs.test.ts
+    - geometry.test.ts
+    - providerUtils.test.ts
+    - scoring.test.ts
+    - tolls.test.ts
+- tsconfig.json
+- tsconfig.tsbuildinfo
+- verify_and_launch.sh
+- vitest.config.ts

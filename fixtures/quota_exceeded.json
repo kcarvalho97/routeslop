@@ -1,0 +1,6 @@
+{
+  "fixture": "quota_exceeded",
+  "source": "Synthetic Demo",
+  "errorClass": "quota_exceeded",
+  "status": 429
+}

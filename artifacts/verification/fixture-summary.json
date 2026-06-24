@@ -1,0 +1,20 @@
+{
+  "command": "pnpm fixtures:validate",
+  "executedAt": "2026-06-24T03:18:56.661Z",
+  "status": "passed",
+  "required": [
+    "melbourne_morning_grid.json",
+    "no_toll_scenario.json",
+    "gym_stop_scenario.json",
+    "provider_failure.json",
+    "quota_exceeded.json",
+    "malformed_provider_response.json",
+    "toll_discrepancy.json",
+    "stale_cache.json",
+    "no_route.json",
+    "dst_transition.json",
+    "frankston_to_werribee.json"
+  ],
+  "missing": [],
+  "routes": 3
+}
